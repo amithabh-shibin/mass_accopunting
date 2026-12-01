@@ -5,6 +5,7 @@
 
 .slide{position:relative;isolation:isolate}.slide:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,24,39,.9),rgba(3,24,39,.57) 44%,transparent 80%)}
 @media(max-width:700px){.slide:before{background:linear-gradient(90deg,#031827ed,#03182794)}}
+<<<<<<< HEAD
 
 .home-about{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:clamp(24px,4vw,60px);padding-block:clamp(36px,5vw,66px)}
 .home-about dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 20px;margin:0 0 15px}
@@ -13,3 +14,5 @@
 .home-about>img{width:100%;height:clamp(300px,31vw,420px);object-fit:cover;border-radius:6px}
 @media(max-width:780px){.home-about{grid-template-columns:1fr}.home-about>img{height:auto;aspect-ratio:2;object-fit:cover}}
 @media(max-width:480px){.home-about dl{grid-template-columns:1fr}}
+=======
+>>>>>>> cfbb656b89a960e7600be21007b5a01fcb8fa13a
